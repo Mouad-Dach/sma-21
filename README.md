@@ -1,9 +1,4 @@
 # Prompt Engineering — Activité Pratique N°1
-
-**Cours** : Agentic AI – Multi Agent Systems
-**École** : ENSET - Université Hassan II de Casablanca
-**Niveau** : Master M2
-
 ---
 
 ## 📁 Structure du Projet
@@ -132,9 +127,3 @@ ollama ls                  # voir les modèles installés
 ![Evaluation Emotion](evaluation_emotion.png)
 
 ---
-
-## 🛠️ Ouvrir dans PyCharm
-
-1. **File** → **Open** → sélectionner le dossier `sma-21`
-2. Ouvrir `sma.ipynb` → **Select Kernel** → `.venv`
-3. Exécuter les cellules avec `Shift + Enter`
